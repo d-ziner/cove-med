@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your call is booked | COVE.MED</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{--bg:#F7FAF9;--surface:#FFFFFF;--tint:#E3F3EF;--sea:#5FB3A8;--teal:#0F6E6B;--teal-deep:#0B5E5B;--ink:#16393A;--muted:#4C6866;--line:#DCE9E6;--display:'Instrument Sans','Helvetica Neue',Arial,sans-serif;--serif:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--bg);color:var(--ink);font-family:var(--display);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.card{width:100%;max-width:560px;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:clamp(32px,6vw,56px);text-align:center}
+.tick{width:64px;height:64px;border-radius:50%;background:var(--tint);display:inline-flex;align-items:center;justify-content:center;margin-bottom:24px}
+h1{margin:0 0 14px;font-weight:500;font-size:clamp(32px,6vw,44px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-family:var(--serif);font-weight:400;color:var(--teal)}
+p{margin:0 0 28px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--teal);color:#fff;text-decoration:none;border-radius:999px;padding:14px 26px;font-weight:500}
+.btn:hover{background:var(--teal-deep)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1853738179202936');
+fbq('track', 'PageView');
+fbq('track', 'Schedule');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1853738179202936&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
+<main class="card">
+  <div class="tick" aria-hidden="true">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0F6E6B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+  </div>
+  <h1>Your call is <em>booked.</em></h1>
+  <p>Thank you. Calendly will email you the time and the meeting link. If you need to change the time, use the link in that email.</p>
+  <a class="btn" href="index.html">Back to COVE.MED</a>
+</main>
+</body>
+</html>
